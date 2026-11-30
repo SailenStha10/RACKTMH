@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "motion/react";
 
+import { mockAvatars } from "@/config/mock-images";
 import { cn } from "@/lib/utils";
 
 interface Leader {
@@ -59,7 +60,7 @@ function LeaderCards({ leaders }: { leaders: readonly Leader[] }) {
               >
                 <div className="relative aspect-4/5 overflow-hidden bg-[#fbeef3]">
                   <Image
-                    src="/placeholders/portrait.svg"
+                    src={mockAvatars[i % mockAvatars.length]}
                     alt=""
                     fill
                     sizes="(min-width: 1024px) 220px, (min-width: 640px) 30vw, 45vw"

@@ -35,9 +35,12 @@ Source of truth: docs/CONTENT_BRIEF.md. Fill Section 4 of the brief and add file
 ## Presidents' Night 2026 (Pokhara, co-host)
 - Exact date, photos, final wording
 
-## Projects carousel (homepage)
-- Three cards are real (Project Jyoti, Presidents' Night, Club Charter). Three are "Coming soon" placeholders (Next Project, Next Event, Next Service): send real projects with a photo each and they replace them (`src/components/projects/viscose/ring/projects.js`, images in `public/projects/`).
-- The carousel is adapted from Viscose by Yousuf Soomro (MIT); the licence is kept in `src/components/projects/viscose/LICENSE`.
+## Mock images (temporary)
+- The site uses stock photos and illustrated avatars from `public/mock/` (listed in `src/config/mock-images.ts`). They do not show the club. Replace them with real photos before launch, including the About photo (the earlier club photo is still at `public/about/team.png`).
+- Gallery preview albums are mock entries in `src/lib/queries/gallery.ts`.
+
+## Projects section (homepage)
+- Three panels are real (Project Jyoti, Presidents' Night, Club Charter) and one is a "Next project" placeholder. Send real projects with a photo each (`src/components/home/ProjectsShowcase.tsx`).
 
 ## Instagram posts (brief 5)
 - Add `content/instagram/<date>-<slug>/post.md` plus images for each post. Until then: no upcoming events, no gallery albums, no announcements, and the impact statistics section is hidden.

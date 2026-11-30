@@ -1,5 +1,6 @@
 import Image from "next/image";
 
+import { mockImages } from "@/config/mock-images";
 import { siteConfig } from "@/config/site";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/layout/SectionHeading";
@@ -13,7 +14,7 @@ const FEATURED_EVENT = {
   tag: "District event, co-host",
   dateLabel: "Date to be confirmed",
   venue: "Pokhara, Nepal",
-  image: "/events/presidents-night.svg",
+  image: mockImages.discussion,
 };
 
 /** Upcoming events: the latest event as a highlight. */
@@ -31,8 +32,8 @@ function EventsShowcase() {
           <article className="grid overflow-hidden rounded-2xl bg-[#0f0f0f] text-white md:grid-cols-2">
             <div className="relative aspect-3/2 md:aspect-auto md:min-h-80">
               <Image
-                src={event.image}
-                alt=""
+                src={event.image.src}
+                alt={event.image.alt}
                 fill
                 sizes="(min-width: 768px) 50vw, 100vw"
                 className="object-cover"

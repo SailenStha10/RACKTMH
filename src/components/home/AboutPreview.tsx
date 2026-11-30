@@ -1,5 +1,6 @@
 import Image from "next/image";
 
+import { mockImages } from "@/config/mock-images";
 import { siteConfig } from "@/config/site";
 import { isTodo } from "@/lib/content";
 import { getSiteSettings } from "@/lib/queries/settings";
@@ -40,15 +41,15 @@ async function AboutPreview() {
 
       <div className="relative isolate -mt-8 flex min-h-[90svh] items-end overflow-hidden sm:-mt-14">
         <Image
-          src="/about/team.png"
-          alt="Members of the Rotaract Club of Kathmandu Height at a club event"
+          src={mockImages.friendsSeated.src}
+          alt={mockImages.friendsSeated.alt}
           fill
           sizes="100vw"
           className="-z-20 object-cover"
         />
         {/* Soft white fade at the top so the headline reads where it overlaps the photo. */}
         <div
-          className="absolute inset-x-0 top-0 -z-10 h-40 bg-linear-to-b from-white/85 to-transparent"
+          className="absolute inset-x-0 top-0 -z-10 h-40 bg-linear-to-b from-white to-transparent"
           aria-hidden="true"
         />
         <div

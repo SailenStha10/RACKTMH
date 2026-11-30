@@ -21,12 +21,12 @@ async function GalleryPreview() {
         {galleryAlbums.map((album) => (
           <Link
             key={album.id}
-            href={`/gallery/${album.slug}`}
+            href="/gallery"
             className="group relative block aspect-3/4 w-56 shrink-0 overflow-hidden rounded-lg sm:w-64 lg:w-72"
           >
             <Image
               src={album.coverUrl}
-              alt=""
+              alt={`Sample photo: ${album.title}`}
               fill
               sizes="(min-width: 1024px) 288px, 256px"
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"

@@ -43,7 +43,7 @@ function MembershipCTA() {
           whileInView={{ opacity: 1, scale: 1, y: 0 }}
           viewport={{ once: true, margin: "0px 0px -15% 0px" }}
           transition={{ type: "spring", stiffness: 70, damping: 16 }}
-          className="bg-brand-primary relative isolate mx-auto flex max-w-5xl flex-col items-center gap-6 overflow-hidden rounded-[2rem] py-8 text-center text-white md:min-h-96 md:justify-center md:py-16"
+          className="bg-brand-primary relative isolate mx-auto flex flex-col items-center gap-6 overflow-hidden rounded-[2rem] py-8 text-center text-white md:min-h-96 md:justify-center md:py-16"
         >
           {/* Drifting shapes */}
           <span

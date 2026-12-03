@@ -19,7 +19,6 @@ const MONTH_NAMES = [
   "December",
 ];
 
-
 async function RotaractorOfTheMonth() {
   const recognition = await getCurrentRecognition();
   if (!recognition) return null;

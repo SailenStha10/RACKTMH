@@ -47,9 +47,9 @@ function ProjectsShowcase() {
   return (
     <section
       id="projects"
-      className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:py-24"
+      className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-10 lg:py-24 2xl:px-14"
     >
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-[96rem]">
         <div className="mb-10 flex flex-col items-start gap-6 sm:mb-12 sm:flex-row sm:items-end sm:justify-between">
           <SectionHeading title="Our projects." align="left" />
           <PillLink href="/projects">View all projects</PillLink>

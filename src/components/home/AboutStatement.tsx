@@ -16,7 +16,7 @@ function AboutStatement({ children }: { children: React.ReactNode }) {
       whileHover={{ y: -14 }}
       viewport={{ once: true, margin: "0px 0px -5% 0px" }}
       transition={{ type: "spring", stiffness: 80, damping: 16 }}
-      className="group bg-brand-primary relative mx-auto max-w-4xl cursor-default overflow-hidden rounded-t-[2rem] px-6 pt-8 pb-10 text-center shadow-[0_-20px_60px_-20px_rgba(166,18,79,0.7)] transition-shadow duration-500 hover:shadow-[0_-30px_80px_-10px_rgba(236,72,153,0.85)] sm:px-12 sm:pt-10 sm:pb-12"
+      className="group bg-brand-primary relative mx-auto max-w-6xl cursor-default overflow-hidden rounded-t-[2rem] px-6 pt-8 pb-10 text-center shadow-[0_-20px_60px_-20px_rgba(166,18,79,0.7)] transition-shadow duration-500 hover:shadow-[0_-30px_80px_-10px_rgba(236,72,153,0.85)] sm:px-12 sm:pt-10 sm:pb-12"
     >
       {/* Light streak that crosses the panel on hover */}
       <span

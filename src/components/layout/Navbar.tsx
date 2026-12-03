@@ -75,8 +75,8 @@ function Navbar() {
 
   return (
     <>
-      <header className="pointer-events-none fixed inset-x-0 top-3 z-40 px-3 sm:top-4 sm:px-6">
-        <div className="pointer-events-auto mx-auto flex h-14 max-w-5xl items-center justify-between rounded-full bg-white/55 pr-2 pl-5 shadow-[0_12px_40px_-14px_rgba(0,0,0,0.35)] ring-1 ring-white/60 backdrop-blur-xl backdrop-saturate-150">
+      <header className="pointer-events-none fixed inset-x-0 top-3 z-40 px-3 sm:top-4 sm:px-6 lg:px-10 2xl:px-14">
+        <div className="pointer-events-auto mx-auto flex h-14 max-w-[96rem] items-center justify-between rounded-full bg-white/55 pr-2 pl-5 shadow-[0_12px_40px_-14px_rgba(0,0,0,0.35)] ring-1 ring-white/60 backdrop-blur-xl backdrop-saturate-150 lg:h-16 lg:pr-3 lg:pl-7">
           <Logo />
 
           <nav

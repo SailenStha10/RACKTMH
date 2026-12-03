@@ -36,7 +36,7 @@ const SOCIALS = [
 function InstagramStrip() {
   return (
     <Section title="See us on our socials." className="py-24 sm:py-32 lg:py-40">
-      <ul className="mx-auto grid max-w-5xl gap-4 sm:grid-cols-3">
+      <ul className="mx-auto grid gap-4 sm:grid-cols-3">
         {SOCIALS.map(({ name, handle, href, Icon, tone }, i) => (
           <Reveal key={name} as="li" y={40} delay={i * 0.1}>
             <a

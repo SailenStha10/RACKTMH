@@ -47,7 +47,7 @@ const AVENUES: { title: string; text: string; Icon: LucideIcon }[] = [
 function FourAvenues() {
   return (
     <Section tone="blush" title="Six ways we serve.">
-      <ul className="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mx-auto grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6">
         {AVENUES.map(({ title, text, Icon }, i) => (
           <Reveal key={title} as="li" delay={i * 0.07} y={32}>
             <article className="group relative h-full overflow-hidden rounded-2xl bg-white p-7 text-left ring-1 ring-black/5 transition-[translate,box-shadow] duration-500 ease-out hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-24px_rgba(166,18,79,0.55)]">

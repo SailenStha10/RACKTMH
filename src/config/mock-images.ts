@@ -11,7 +11,10 @@ export const mockImages = {
   friendsSeated: photo("friends-seated", "friends sitting arm in arm"),
   handsTogether: photo("hands-together", "hands stacked together"),
   beachCleanup: photo("beach-cleanup", "volunteers collecting litter"),
-  schoolChildren: photo("school-children", "school children smiling and waving"),
+  schoolChildren: photo(
+    "school-children",
+    "school children smiling and waving",
+  ),
   audience: photo("audience", "an audience at an evening event"),
   discussion: photo("discussion", "a group discussion"),
   packingBoxes: photo("packing-boxes", "volunteers loading supply boxes"),

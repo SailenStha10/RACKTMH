@@ -1,9 +1,9 @@
 // Database is disabled for the frontend-only phase. Re-point this to Prisma
 // (see git history before this change) when the backend work resumes.
-import "server-only"
+import "server-only";
 
-import { mockImages } from "@/config/mock-images"
-import type { GalleryAlbumCard } from "@/types/public"
+import { mockImages } from "@/config/mock-images";
+import type { GalleryAlbumCard } from "@/types/public";
 
 // Mock albums: generic category names over sample photos.
 const MOCK_ALBUMS: GalleryAlbumCard[] = [
@@ -20,10 +20,10 @@ const MOCK_ALBUMS: GalleryAlbumCard[] = [
   title,
   coverUrl: image.src,
   imageCount: 1,
-}))
+}));
 
 export async function getGalleryAlbums(
   limit: number,
 ): Promise<GalleryAlbumCard[]> {
-  return MOCK_ALBUMS.slice(0, limit)
+  return MOCK_ALBUMS.slice(0, limit);
 }

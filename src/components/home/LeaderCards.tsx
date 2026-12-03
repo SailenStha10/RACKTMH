@@ -22,7 +22,7 @@ function LeaderCards({ leaders }: { leaders: readonly Leader[] }) {
   const centre = Math.floor(leaders.length / 2);
 
   return (
-    <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-x-4 gap-y-10 px-3 sm:grid-cols-3 sm:px-0 lg:grid-cols-5 lg:gap-x-5">
+    <ul className="mx-auto grid grid-cols-2 gap-x-4 gap-y-10 px-3 sm:grid-cols-3 sm:px-0 lg:grid-cols-5 lg:gap-x-5">
       {leaders.map((leader, i) => {
         const offset = i - centre;
         const isCentre = offset === 0;

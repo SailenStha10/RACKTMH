@@ -32,7 +32,11 @@ function Section({
 }: SectionProps) {
   return (
     <section
-      className={cn("py-16 sm:py-20 lg:py-24", TONE_CLASSES[tone], className)}
+      className={cn(
+        "py-16 sm:py-20 lg:py-24 2xl:py-32",
+        TONE_CLASSES[tone],
+        className,
+      )}
       {...props}
     >
       <Container className={containerClassName}>

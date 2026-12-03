@@ -6,7 +6,7 @@ import { Section } from "@/components/layout/Section";
 function ComingSoon({ title, image }: { title: string; image: MockImage }) {
   return (
     <Section title={title} className="pt-32 sm:pt-40">
-      <div className="relative mx-auto aspect-4/3 max-w-5xl overflow-hidden rounded-3xl bg-[#fbeef3] sm:aspect-21/9">
+      <div className="relative mx-auto aspect-4/3 max-w-7xl overflow-hidden rounded-3xl bg-[#fbeef3] sm:aspect-21/9">
         <Image
           src={image.src}
           alt={image.alt}
